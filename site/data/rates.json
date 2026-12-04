@@ -1,175 +1,175 @@
 {
  "source": "Oʻzbekiston Respublikasi Markaziy banki (cbu.uz)",
  "sourceUrl": "https://cbu.uz/uz/arkhiv-kursov-valyut/",
- "fetched": "2026-12-05T00:22+05:00",
- "date": "04.12.2026",
+ "fetched": "2026-12-05T03:03+05:00",
+ "date": "05.12.2026",
  "rates": [
   {
    "ccy": "USD",
    "uz": "AQSH dollari",
    "ru": "Доллар США",
    "nominal": 1,
-   "rate": 12057.03,
-   "diff": 11.06
+   "rate": 12084.47,
+   "diff": 27.44
   },
   {
    "ccy": "EUR",
    "uz": "EVRO",
    "ru": "Евро",
    "nominal": 1,
-   "rate": 13060.17,
-   "diff": -32.59
+   "rate": 13059.69,
+   "diff": -0.48
   },
   {
    "ccy": "RUB",
    "uz": "Rossiya rubli",
    "ru": "Российский рубль",
    "nominal": 1,
-   "rate": 145.76,
-   "diff": 0.47
+   "rate": 145.55,
+   "diff": -0.21
   },
   {
    "ccy": "GBP",
    "uz": "Angliya funt sterlingi",
    "ru": "Фунт стерлингов",
    "nominal": 1,
-   "rate": 15650.02,
-   "diff": -45.88
+   "rate": 15644.55,
+   "diff": -5.47
   },
   {
    "ccy": "JPY",
    "uz": "Yaponiya iyenasi",
    "ru": "Иена",
    "nominal": 1,
-   "rate": 75.17,
-   "diff": 0.55
+   "rate": 75.02,
+   "diff": -0.15
   },
   {
    "ccy": "AZN",
    "uz": "Ozarbayjon manati",
    "ru": "Азербайджанский манат",
    "nominal": 1,
-   "rate": 7092.37,
-   "diff": 6.51
+   "rate": 7108.51,
+   "diff": 16.14
   },
   {
    "ccy": "BDT",
    "uz": "Bangladesh takasi",
    "ru": "Бангладешская така",
    "nominal": 1,
-   "rate": 96.81,
-   "diff": 0.35
+   "rate": 97.03,
+   "diff": 0.22
   },
   {
    "ccy": "BHD",
    "uz": "Bahrayn dinori",
    "ru": "Бахрейнский динар",
    "nominal": 1,
-   "rate": 31973.03,
-   "diff": 29.33
+   "rate": 32045.8,
+   "diff": 72.77
   },
   {
    "ccy": "BND",
    "uz": "Bruney dollari",
    "ru": "Брунейский доллар",
    "nominal": 1,
-   "rate": 9318.36,
-   "diff": 9.98
+   "rate": 9321.56,
+   "diff": 3.2
   },
   {
    "ccy": "BRL",
    "uz": "Braziliya reali",
    "ru": "Бразильский реал",
    "nominal": 1,
-   "rate": 2158.24,
-   "diff": 4.29
+   "rate": 2133.6,
+   "diff": -24.64
   },
   {
    "ccy": "BYN",
    "uz": "Belorus rubli",
    "ru": "Белорусский рубль",
    "nominal": 1,
-   "rate": 3972.66,
-   "diff": 10.17
+   "rate": 3971.24,
+   "diff": -1.42
   },
   {
    "ccy": "CAD",
    "uz": "Kanada dollari",
    "ru": "Канадский доллар",
    "nominal": 1,
-   "rate": 8446.85,
-   "diff": -8.24
+   "rate": 8460.74,
+   "diff": 13.89
   },
   {
    "ccy": "CHF",
    "uz": "Shveytsariya franki",
    "ru": "Швейцарский франк",
    "nominal": 1,
-   "rate": 14213.17,
-   "diff": 19.73
+   "rate": 14160.38,
+   "diff": -52.79
   },
   {
    "ccy": "CNY",
    "uz": "Xitoy yuani",
    "ru": "Юань ренминби",
    "nominal": 1,
-   "rate": 1810.75,
-   "diff": 2.15
+   "rate": 1811.6,
+   "diff": 0.85
   },
   {
    "ccy": "CUP",
    "uz": "Kuba pesosi",
    "ru": "Кубинское песо",
    "nominal": 1,
-   "rate": 502.38,
-   "diff": 0.46
+   "rate": 503.52,
+   "diff": 1.14
   },
   {
    "ccy": "CZK",
    "uz": "Chexiya kronasi",
    "ru": "Чешская крона",
    "nominal": 1,
-   "rate": 536.58,
-   "diff": -1.38
+   "rate": 535.33,
+   "diff": -1.25
   },
   {
    "ccy": "DKK",
    "uz": "Daniya kronasi",
    "ru": "Датская крона",
    "nominal": 1,
-   "rate": 1747.52,
-   "diff": -4.19
+   "rate": 1747.35,
+   "diff": -0.17
   },
   {
    "ccy": "DZD",
    "uz": "Jazoir dinori",
    "ru": "Алжирский динар",
    "nominal": 1,
-   "rate": 87.06,
-   "diff": -0.29
+   "rate": 87.02,
+   "diff": -0.04
   },
   {
    "ccy": "EGP",
    "uz": "Misr funti",
    "ru": "Египетский фунт",
    "nominal": 1,
-   "rate": 223.61,
-   "diff": 0.41
+   "rate": 224.12,
+   "diff": 0.51
   },
   {
    "ccy": "AFN",
    "uz": "Afg‘oniston afg‘onisi",
    "ru": "Афгани",
    "nominal": 1,
-   "rate": 177.75,
-   "diff": 0.16
+   "rate": 180.93,
+   "diff": 3.18
   },
   {
    "ccy": "ARS",
    "uz": "Argentina pesosi",
    "ru": "Аргентинское песо",
    "nominal": 1,
-   "rate": 7.46,
+   "rate": 7.47,
    "diff": 0.01
   },
   {
@@ -177,56 +177,56 @@
    "uz": "Gruziya larisi",
    "ru": "Грузинский лари",
    "nominal": 1,
-   "rate": 4657.02,
-   "diff": 4.27
+   "rate": 4667.62,
+   "diff": 10.6
   },
   {
    "ccy": "HKD",
    "uz": "Gongkong dollari",
    "ru": "Гонгконгский доллар",
    "nominal": 1,
-   "rate": 1539.14,
-   "diff": 1.84
+   "rate": 1542.63,
+   "diff": 3.49
   },
   {
    "ccy": "HUF",
    "uz": "Vengriya forinti",
    "ru": "Венгерский форинт",
    "nominal": 1,
-   "rate": 35.36,
-   "diff": -0.12
+   "rate": 35.32,
+   "diff": -0.04
   },
   {
    "ccy": "IDR",
    "uz": "Indoneziya rupiyasi",
    "ru": "Рупия",
    "nominal": 10,
-   "rate": 6.55,
-   "diff": 0.0
+   "rate": 6.57,
+   "diff": 0.02
   },
   {
    "ccy": "ILS",
    "uz": "Isroil shekeli",
    "ru": "Новый израильский шекель",
    "nominal": 1,
-   "rate": 3694.74,
-   "diff": -2.72
+   "rate": 3685.53,
+   "diff": -9.21
   },
   {
    "ccy": "INR",
    "uz": "Hindiston rupiyasi",
    "ru": "Индийская рупия",
    "nominal": 1,
-   "rate": 129.69,
-   "diff": 0.14
+   "rate": 129.98,
+   "diff": 0.29
   },
   {
    "ccy": "IQD",
    "uz": "Iroq dinori",
    "ru": "Иракский динар",
    "nominal": 1,
-   "rate": 7.95,
-   "diff": 0.0
+   "rate": 7.97,
+   "diff": 0.02
   },
   {
    "ccy": "IRR",
@@ -241,64 +241,64 @@
    "uz": "Islandiya kronasi",
    "ru": "Исландская крона",
    "nominal": 1,
-   "rate": 95.33,
-   "diff": -0.23
+   "rate": 95.32,
+   "diff": -0.01
   },
   {
    "ccy": "JOD",
    "uz": "Iordaniya dinori",
    "ru": "Иорданский динар",
    "nominal": 1,
-   "rate": 17005.68,
-   "diff": 15.6
+   "rate": 17044.39,
+   "diff": 38.71
   },
   {
    "ccy": "AUD",
    "uz": "Avstraliya dollari",
    "ru": "Австралийский доллар",
    "nominal": 1,
-   "rate": 7975.73,
-   "diff": -19.18
+   "rate": 7939.5,
+   "diff": -36.23
   },
   {
    "ccy": "KGS",
    "uz": "Qirg‘iz somi",
    "ru": "Киргизский сом",
    "nominal": 1,
-   "rate": 137.83,
-   "diff": 0.13
+   "rate": 138.14,
+   "diff": 0.31
   },
   {
    "ccy": "KHR",
    "uz": "Kambodja riyeli",
    "ru": "Риель",
    "nominal": 1,
-   "rate": 2.96,
-   "diff": 0.02
+   "rate": 2.97,
+   "diff": 0.01
   },
   {
    "ccy": "KRW",
    "uz": "Koreya Respublikasi voni",
    "ru": "Вона Республики Корея",
    "nominal": 1,
-   "rate": 9.12,
-   "diff": 0.05
+   "rate": 9.15,
+   "diff": 0.03
   },
   {
    "ccy": "KWD",
    "uz": "Quvayt dinori",
    "ru": "Кувейтский динар",
    "nominal": 1,
-   "rate": 38956.48,
-   "diff": 23.16
+   "rate": 39045.14,
+   "diff": 88.66
   },
   {
    "ccy": "KZT",
    "uz": "Qozog‘iston tengesi",
    "ru": "Казахстанский тенге",
    "nominal": 1,
-   "rate": 26.3,
-   "diff": -0.13
+   "rate": 26.36,
+   "diff": 0.06
   },
   {
    "ccy": "LAK",
@@ -321,32 +321,32 @@
    "uz": "Liviya dinori",
    "ru": "Ливийский динар",
    "nominal": 1,
-   "rate": 1852.36,
-   "diff": -1.27
+   "rate": 1866.01,
+   "diff": 13.65
   },
   {
    "ccy": "MAD",
    "uz": "Marokash dirhami",
    "ru": "Марокканский дирхам",
    "nominal": 1,
-   "rate": 1187.46,
-   "diff": -6.31
+   "rate": 1186.71,
+   "diff": -0.75
   },
   {
    "ccy": "MDL",
    "uz": "Moldaviya leyi",
    "ru": "Молдавский лей",
    "nominal": 1,
-   "rate": 647.53,
-   "diff": -1.85
+   "rate": 648.13,
+   "diff": 0.6
   },
   {
    "ccy": "MMK",
    "uz": "Myanma kyati",
    "ru": "Мьянманский кьят",
    "nominal": 1,
-   "rate": 5.74,
-   "diff": 0.0
+   "rate": 5.75,
+   "diff": 0.01
   },
   {
    "ccy": "MNT",
@@ -354,247 +354,247 @@
    "ru": "Монгольский тугpик",
    "nominal": 1,
    "rate": 3.34,
-   "diff": 0.01
+   "diff": 0.0
   },
   {
    "ccy": "MXN",
    "uz": "Meksika pesosi",
    "ru": "Мексиканское песо",
    "nominal": 1,
-   "rate": 613.98,
-   "diff": -0.61
+   "rate": 608.6,
+   "diff": -5.38
   },
   {
    "ccy": "MYR",
    "uz": "Malayziya ringgiti",
    "ru": "Малайзийский ринггит",
    "nominal": 1,
-   "rate": 2892.41,
-   "diff": -1.17
+   "rate": 2885.5,
+   "diff": -6.91
   },
   {
    "ccy": "NOK",
    "uz": "Norvegiya kronasi",
    "ru": "Норвежская крона",
    "nominal": 1,
-   "rate": 1223.38,
-   "diff": -4.8
+   "rate": 1215.72,
+   "diff": -7.66
   },
   {
    "ccy": "NZD",
    "uz": "Yangi Zelandiya dollari",
    "ru": "Новозеландский доллар",
    "nominal": 1,
-   "rate": 6513.21,
-   "diff": -33.77
+   "rate": 6494.19,
+   "diff": -19.02
   },
   {
    "ccy": "OMR",
    "uz": "Ummon riali",
    "ru": "Оманский риал",
    "nominal": 1,
-   "rate": 31316.96,
-   "diff": 28.73
+   "rate": 31388.23,
+   "diff": 71.27
   },
   {
    "ccy": "PHP",
    "uz": "Filippin pesosi",
    "ru": "Филиппинское песо",
    "nominal": 1,
-   "rate": 187.98,
-   "diff": -0.16
+   "rate": 188.39,
+   "diff": 0.41
   },
   {
    "ccy": "PKR",
    "uz": "Pokiston rupiyasi",
    "ru": "Пакистанская рупия",
    "nominal": 1,
-   "rate": 43.65,
-   "diff": 0.05
+   "rate": 43.74,
+   "diff": 0.09
   },
   {
    "ccy": "PLN",
    "uz": "Polsha zlotiysi",
    "ru": "Злотый",
    "nominal": 1,
-   "rate": 2944.33,
-   "diff": -17.7
+   "rate": 2933.69,
+   "diff": -10.64
   },
   {
    "ccy": "QAR",
    "uz": "Qatar riali",
    "ru": "Катарский риал",
    "nominal": 1,
-   "rate": 3307.55,
-   "diff": 3.03
+   "rate": 3314.45,
+   "diff": 6.9
   },
   {
    "ccy": "RON",
    "uz": "Ruminiya leyi",
    "ru": "Румынский лей",
    "nominal": 1,
-   "rate": 2444.11,
-   "diff": -7.7
+   "rate": 2441.36,
+   "diff": -2.75
   },
   {
    "ccy": "RSD",
    "uz": "Serbiya dinori",
    "ru": "Сербский динар",
    "nominal": 1,
-   "rate": 111.01,
-   "diff": -0.24
+   "rate": 110.99,
+   "diff": -0.02
   },
   {
    "ccy": "AMD",
    "uz": "Armaniston drami",
    "ru": "Армянский драм",
    "nominal": 1,
-   "rate": 33.4,
-   "diff": -0.06
+   "rate": 33.47,
+   "diff": 0.07
   },
   {
    "ccy": "SAR",
    "uz": "Saudiya Arabistoni riali",
    "ru": "Саудовский риял",
    "nominal": 1,
-   "rate": 3212.21,
-   "diff": 2.6
+   "rate": 3219.52,
+   "diff": 7.31
   },
   {
    "ccy": "SDG",
    "uz": "Sudan funti",
    "ru": "Суданский фунт",
    "nominal": 1,
-   "rate": 20.09,
-   "diff": 0.02
+   "rate": 20.14,
+   "diff": 0.05
   },
   {
    "ccy": "SEK",
    "uz": "Shvetsiya kronasi",
    "ru": "Шведская крона",
    "nominal": 1,
-   "rate": 1163.56,
-   "diff": -5.16
+   "rate": 1162.63,
+   "diff": -0.93
   },
   {
    "ccy": "SGD",
    "uz": "Singapur dollari",
    "ru": "Сингапурский доллар",
    "nominal": 1,
-   "rate": 9318.36,
-   "diff": 9.98
+   "rate": 9321.56,
+   "diff": 3.2
   },
   {
    "ccy": "SYP",
    "uz": "Suriya funti",
    "ru": "Сирийский фунт",
    "nominal": 1,
-   "rate": 98.81,
-   "diff": 0.09
+   "rate": 99.05,
+   "diff": 0.24
   },
   {
    "ccy": "THB",
    "uz": "Tailand bati",
    "ru": "Бат",
    "nominal": 1,
-   "rate": 356.35,
-   "diff": 2.42
+   "rate": 354.96,
+   "diff": -1.39
   },
   {
    "ccy": "TJS",
    "uz": "Tojikiston somonisi",
    "ru": "Сомони",
    "nominal": 1,
-   "rate": 1299.25,
-   "diff": 8.15
+   "rate": 1305.02,
+   "diff": 5.77
   },
   {
    "ccy": "TMT",
    "uz": "Turkmaniston manati",
    "ru": "Новый туркменский манат",
    "nominal": 1,
-   "rate": 3444.87,
-   "diff": 3.16
+   "rate": 3452.71,
+   "diff": 7.84
   },
   {
    "ccy": "TND",
    "uz": "Tunis dinori",
    "ru": "Тунисский динар",
    "nominal": 1,
-   "rate": 3892.75,
-   "diff": -3.48
+   "rate": 3922.38,
+   "diff": 29.63
   },
   {
    "ccy": "TRY",
    "uz": "Turkiya lirasi",
    "ru": "Турецкая лира",
    "nominal": 1,
-   "rate": 236.95,
-   "diff": 0.12
+   "rate": 237.12,
+   "diff": 0.17
   },
   {
    "ccy": "UAH",
    "uz": "Ukraina grivnasi",
    "ru": "Гривна",
    "nominal": 1,
-   "rate": 266.37,
-   "diff": 0.24
+   "rate": 267.91,
+   "diff": 1.54
   },
   {
    "ccy": "AED",
    "uz": "BAA dirhami",
    "ru": "Дирхам ОАЭ",
    "nominal": 1,
-   "rate": 3282.52,
-   "diff": 2.83
+   "rate": 3290.26,
+   "diff": 7.74
   },
   {
    "ccy": "UYU",
    "uz": "Urugvay pesosi",
    "ru": "Уругвайское песо",
    "nominal": 1,
-   "rate": 295.52,
-   "diff": 0.28
+   "rate": 295.21,
+   "diff": -0.31
   },
   {
    "ccy": "VES",
    "uz": "Venesuela bolivari",
    "ru": "Венесуэльский боливар",
    "nominal": 1,
-   "rate": 12.92,
-   "diff": -0.02
+   "rate": 12.93,
+   "diff": 0.01
   },
   {
    "ccy": "VND",
    "uz": "Vetnam dongi",
    "ru": "Донг",
    "nominal": 10,
-   "rate": 4.59,
-   "diff": 0.0
+   "rate": 4.63,
+   "diff": 0.04
   },
   {
    "ccy": "XDR",
    "uz": "SDR",
    "ru": "СДР",
    "nominal": 1,
-   "rate": 16133.54,
-   "diff": -21.56
+   "rate": 16155.41,
+   "diff": 21.87
   },
   {
    "ccy": "YER",
    "uz": "Yaman riali",
    "ru": "Йеменский риал",
    "nominal": 1,
-   "rate": 50.97,
-   "diff": 0.04
+   "rate": 51.09,
+   "diff": 0.12
   },
   {
    "ccy": "ZAR",
    "uz": "Janubiy Afrika randi",
    "ru": "Рэнд",
    "nominal": 1,
-   "rate": 695.14,
-   "diff": 2.09
+   "rate": 692.55,
+   "diff": -2.59
   }
  ]
 }
